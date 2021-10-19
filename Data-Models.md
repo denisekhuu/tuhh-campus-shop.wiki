@@ -1,5 +1,5 @@
 productsInterface
-{
+`{
 id: number,
 name: String, 
 price: Number,
@@ -8,4 +8,4 @@ stock: Number,
 description: String, 
 rating: Number, 
 tags: String[]
-}
+}`
